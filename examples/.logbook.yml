@@ -1,0 +1,8 @@
+vault: ~/Documents/MyVault
+folder: Sessions
+locale: en
+protected:
+  frontmatter_key: protected
+  paths: ["Private/"]
+link:
+  search_folders: ["Projects", "Areas", "MOCs"]

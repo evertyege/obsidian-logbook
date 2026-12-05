@@ -1,0 +1,5 @@
+---
+description: Write an Obsidian summary note at the end of meaningful sessions
+alwaysApply: false
+---
+When the user asks to log or summarize the session, or a session produced real work, follow `skills/logbook/SKILL.md` in this repo (copy it into your project or reference its absolute path).

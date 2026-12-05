@@ -1,0 +1,24 @@
+# Save as .logbook.yml in your vault root.
+vault: ~/Documents/MyVault          # absolute path to the vault (required)
+
+folder: Sessions                    # where session notes go, relative to the vault
+filename: "{date} - {title}.md"     # {date} = YYYY-MM-DD, {title} = short outcome title
+locale: en                          # en | tr  (see locales/)
+
+frontmatter:
+  type: session
+  extra_tags: []                    # added after the default tag "session"
+  # Optional: rename keys to match your vault conventions
+  keys: { type: type, created: created, tags: tags, up: up, source: source, status: status }
+
+protected:
+  frontmatter_key: protected        # notes with "<key>: true" are never touched
+  paths: ["Private/", "Journal/Secret/"]
+
+link:
+  search_folders: ["Projects", "Areas", "Sources", "MOCs"]
+  project_backlink_heading: "## Sessions"
+
+daily_note:
+  folder: Daily                     # set to null to skip daily-note links
+  filename: "{date}.md"
